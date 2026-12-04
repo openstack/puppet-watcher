@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-watcher
+==============
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-watcher.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-watcher.svg)
 
 <!-- Change things from this point on -->
-
-watcher
-=======
 
 #### Table of Contents
 
